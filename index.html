@@ -9,7 +9,6 @@
   <meta name="description" content="1009 Co Corp provides administrative, management, and operational support services for businesses nationwide.">
   <meta name="author" content="1009 Co Corp">
 
-  <!-- Stripe domain verification ready -->
   <meta name="robots" content="index, follow">
 
   <style>
@@ -38,7 +37,7 @@
     }
     .services {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr));
       gap: 20px;
     }
     .card {
@@ -53,15 +52,25 @@
       text-align: center;
       padding: 40px 20px;
     }
-    .cta a {
+    .cta .payment-button {
       display: inline-block;
       margin-top: 15px;
       padding: 14px 26px;
-      background: #00a86b;
+      background: #007b50;
       color: #fff;
       text-decoration: none;
       font-weight: bold;
       border-radius: 4px;
+    }
+    .cta a {
+      color: #fff;
+    }
+    a:focus-visible {
+      outline: 3px solid #1d65b2;
+      outline-offset: 4px;
+    }
+    .cta a:focus-visible {
+      outline-color: #fff;
     }
     footer {
       background: #222;
@@ -75,7 +84,7 @@
     }
     .legal {
       font-size: 13px;
-      color: #666;
+      color: #ccc;
       margin-top: 15px;
     }
   </style>
@@ -124,8 +133,8 @@
 </section>
 
 <section>
-  <h2>Pricing (General)</h2>
-  <p>Pricing varies based on scope and service requirements.</p>
+  <h2>Service Pricing</h2>
+  <p>Prices are in U.S. dollars (USD). Final pricing depends on the scope and service requirements.</p>
   <ul>
     <li>Administrative Support Packages: starting at $150</li>
     <li>Management & Consulting Services: starting at $250</li>
@@ -134,21 +143,27 @@
 </section>
 
 <section class="cta">
-  <h2>Make a Payment or Request Service</h2>
-  <p>Secure payments are processed through Stripe.</p>
-
-  <!-- Replace # with your Stripe Payment Link -->
-  <a href="#" target="_blank">Pay Invoice / Purchase Service</a>
+  <h2>Pay for Services</h2>
+  <p>Review your service details and confirm the amount before paying. Stripe hosts checkout and handles your payment details.</p>
+  <a class="payment-button" href="https://buy.stripe.com/00w6oJ64Y9fBe89fXr9AA00">Continue to Stripe Checkout</a>
+  <p>If you received an invoice with its own payment link, use the link on that invoice.</p>
+  <p><a href="#payment-support">Payment and service questions</a> · <a href="#contact">Request a quote</a></p>
 </section>
 
-<section>
-  <h2>Contact Information</h2>
+<section id="payment-support">
+  <h2>Payment and Service Questions</h2>
+  <p>Before paying, review the agreed scope of work, delivery timing, and any refund or cancellation terms in your quote or service agreement. If you need those details in writing, contact us before paying.</p>
+  <p>For billing questions, a refund or cancellation request, or a payment that does not match your quote, contact us by email or phone. If you have an invoice or payment receipt, include its reference number.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact and Customer Support</h2>
   <p>
     <strong>1009 Co Corp</strong><br>
     3900 Lakeland Dr. Ste 200 #1208<br>
     Flowood, Mississippi 39232 USA<br><br>
 
-    Phone: (662) 308-9228<br>
+    Phone: <a href="tel:+16623089228">(662) 308-9228</a><br>
     Email: <a href="mailto:admin@1009cocorp.com">admin@1009cocorp.com</a>
   </p>
 </section>
